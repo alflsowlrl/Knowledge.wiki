@@ -8,6 +8,6 @@
     MatchDriver "nvidia-drm" <br>
     Driver "nvidia" <br>
     Option "AllowEmptyInitialConfiguration" <br>
-    **Option "RegistryDwords" "EnableBrightnessControl=1;" ** <br>
+    <strong> Option "RegistryDwords" "EnableBrightnessControl=1;" </strong><br>
     ModulePath "/usr/lib/x86_64-linux-gnu/nvidia/xorg" <br>
 EndSection 

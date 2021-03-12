@@ -3,12 +3,11 @@
 Option "RegistryDwords" "EnableBrightnessControl=1;
 
 ### like
-
-Section "OutputClass"
+`Section "OutputClass"
     Identifier "nvidia"
     MatchDriver "nvidia-drm"
     Driver "nvidia"
     Option "AllowEmptyInitialConfiguration"
     Option "RegistryDwords" "EnableBrightnessControl=1;" # Add this
     ModulePath "/usr/lib/x86_64-linux-gnu/nvidia/xorg"
-EndSection
+EndSection`
